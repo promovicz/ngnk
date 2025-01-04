@@ -27,6 +27,7 @@ community:
     analysis of ngn/k AoC solutions    https://github.com/kidd/arraylangs-index
     dyalog competition solutions       https://github.com/xpqz/dyalogk
     fun little ngn/k programs          https://github.com/shadowninja55/funk
+    simple graphics programming        https://github.com/NuxTuxSux/ASDL
   interop:
     windows port                       https://github.com/traws0/ngnk-windows
     rust bindings                      https://crates.io/crates/ngnk
