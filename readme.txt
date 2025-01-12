@@ -1,5 +1,8 @@
 this k implementation is no longer supported
-for others, see https://k.miraheze.org/wiki/Running_K
+
+there's an actively maintained fork at https://codeberg.org/growler/k
+
+for other implementations, see https://k.miraheze.org/wiki/Running_K
 
 
 
