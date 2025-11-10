@@ -190,7 +190,7 @@ Adverbs:   ' / \ ': /: \:
    f' each1     #'("abc";3 4 5 6) -> 3 4
  x F' each2     2 3#'"ab" -> ("aa";"bbb")
    X' binsearch 1 3 5 7 9'8 9 0 -> 3 4 -1
-   I' case      0 1 0'["abc";"xyz"] -> "ayc"
+   I'[X;..] case 2 0 1 2'[`a`b`c`d;1 2 3 4;"abcd"] -> ("a";`b;3;"d")
    F/ fold      +/1 2 3 -> 6
    F\ scan      +\1 2 3 -> 1 3 6
  x F/ seeded /  10+/1 2 3 -> 16
