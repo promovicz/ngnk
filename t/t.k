@@ -710,6 +710,8 @@ abcde:0;`abcde~*|!.0#`        / 1
 `j@+`nm`a!(("al";"bo");23 34) / "[{\"nm\":\"al\",\"a\":23},{\"nm\":\"bo\",\"a\":34}]"
 `j@-1 0 1 2 0N                / "[-1,0,1,2,null]"
 `j@`j?"[true,false,null]"     / "[true,false,null]"
+`j@`j?"true"                  / "true"
+`j@`j?"false"                 / "false"
 `0:`j@"абвгдежзий"            / "абвгдежзий"
 `0:`j@`j?"\"👀\""             / "👀"
 `j?"\"aa\\n\""                / "aa\n"
