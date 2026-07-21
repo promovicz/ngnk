@@ -44,6 +44,7 @@ community:
     kpl, apl-like extensions for k     https://codeberg.org/CptJimKirk/kpl
     bindings for a regex library       https://github.com/x86y/onikuruma
     videos of solving aoc in ngn/k     https://www.twitch.tv/fcopy
+    language with vocabulary of q/kdb+ https://github.com/BonucciAndrea/amber
 
 source:
 0.c main()                       k.h  embedding api
